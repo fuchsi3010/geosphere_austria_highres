@@ -17,7 +17,7 @@ station integrations — so rain automations can fire **before** it rains.
 > Data: GeoSphere Austria Data Hub, licensed **CC BY 4.0**. The API is open and
 > needs no API key. This integration polls gently — aligned to the model's
 > 15-minute publish cadence (a few seconds after each new run, with random
-> jitter so installs don't sync up), with a 10 s timeout — well under the API's
+> jitter so installs don't sync up), with a 30 s timeout — well under the API's
 > rate limits.
 >
 > *Not affiliated with or endorsed by GeoSphere Austria. "GeoSphere Austria" is

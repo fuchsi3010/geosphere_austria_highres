@@ -51,5 +51,5 @@ class GeoSphereApiClient:
             raise
         except (TimeoutError, aiohttp.ClientError) as err:
             raise GeoSphereConnectionError(
-                f"Error connecting to GeoSphere API: {err}"
+                f"Error connecting to GeoSphere API: {err!r}"
             ) from err

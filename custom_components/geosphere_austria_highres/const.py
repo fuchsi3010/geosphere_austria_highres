@@ -50,7 +50,8 @@ DOWNPOUR_THRESHOLD_MM = 1.0
 # alert threshold so light drizzle reads as cloudy rather than rainy.
 CONDITION_RAINY_MMH = 0.5
 CONDITION_POURING_MMH = 4.0
-REQUEST_TIMEOUT = 10
+# 30 s: the API regularly took >10 s on scheduled polls (20-35 timeouts/day, Dec 2026)
+REQUEST_TIMEOUT = 30
 STEP_MINUTES = 15
 STEPS_PER_HOUR = 4
 # Each timestamp labels the END of its 15-min accumulation window (the first
